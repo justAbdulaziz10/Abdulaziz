@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7451,
-  "activeDays": 314,
-  "streak": 3,
+  "total": 7459,
+  "activeDays": 311,
+  "streak": 4,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
-  "from": "2025-11-23",
-  "to": "2026-11-28"
+  "from": "2025-11-30",
+  "to": "2026-11-29"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "year": "2026",
-   "watched": "2026-11-23",
-   "rating": 5,
-   "url": "https://letterboxd.com/notabdulaziz/film/the-hunger-games-sunrise-on-the-reaping/"
+   "title": "The Inventor: Out for Blood in Silicon Valley",
+   "year": "2019",
+   "watched": "2026-11-28",
+   "rating": null,
+   "url": "https://letterboxd.com/notabdulaziz/film/the-inventor-out-for-blood-in-silicon-valley/"
   }
  },
  "f1": {
@@ -49,7 +49,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-11-28T11:43:45.206Z",
+ "updated": "2026-11-29T11:54:55.006Z",
  "f1Result": {
   "raceName": "Las Vegas Grand Prix",
   "round": 21,
@@ -88,11 +88,11 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 124,
+   "activeUsers": 118,
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 19,
+   "activeUsers": 18,
    "period": "P28D"
   }
  },
@@ -159,12 +159,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1235,
+  "githubPrs": 1238,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2067,
-  "activeDays": 93,
+  "pushes": 2072,
+  "activeDays": 94,
   "first": "2026-08-23"
  },
  "x": {

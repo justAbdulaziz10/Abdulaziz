@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7533,
-  "activeDays": 313,
-  "streak": 11,
+  "total": 7382,
+  "activeDays": 314,
+  "streak": 12,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-07",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "Rocky III",
-   "year": "1982",
-   "watched": "2026-12-05",
+   "title": "Rocky IV",
+   "year": "1985",
+   "watched": "2026-12-06",
    "rating": null,
-   "url": "https://letterboxd.com/notabdulaziz/film/rocky-iii/"
+   "url": "https://letterboxd.com/notabdulaziz/film/rocky-iv/"
   }
  },
  "f1": {
@@ -49,7 +49,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-06T11:52:52.781Z",
+ "updated": "2026-12-07T13:22:09.973Z",
  "f1Result": {
   "raceName": "Qatar Grand Prix",
   "round": 22,
@@ -159,12 +159,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1254,
+  "githubPrs": 1255,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2129,
-  "activeDays": 100,
+  "pushes": 2138,
+  "activeDays": 101,
   "first": "2026-08-23"
  },
  "x": {

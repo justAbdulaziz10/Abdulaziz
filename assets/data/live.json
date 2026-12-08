@@ -1,15 +1,15 @@
 {
  "github": {
-  "total": 7382,
-  "activeDays": 314,
-  "streak": 12,
+  "total": 7389,
+  "activeDays": 315,
+  "streak": 13,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-07",
-  "to": "2026-12-07"
+  "to": "2026-12-08"
  },
  "letterboxd": {
   "films": 1657,
@@ -49,7 +49,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-07T13:22:09.973Z",
+ "updated": "2026-12-08T14:24:06.897Z",
  "f1Result": {
   "raceName": "Qatar Grand Prix",
   "round": 22,
@@ -88,11 +88,11 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 111,
+   "activeUsers": 109,
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 17,
+   "activeUsers": 18,
    "period": "P28D"
   }
  },

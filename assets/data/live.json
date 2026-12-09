@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7389,
-  "activeDays": 315,
-  "streak": 13,
+  "total": 7401,
+  "activeDays": 316,
+  "streak": 14,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-07",
-  "to": "2026-12-08"
+  "to": "2026-12-09"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "Rocky IV",
-   "year": "1985",
-   "watched": "2026-12-06",
-   "rating": null,
-   "url": "https://letterboxd.com/notabdulaziz/film/rocky-iv/"
+   "title": "Hoppers",
+   "year": "2026",
+   "watched": "2026-12-09",
+   "rating": 3,
+   "url": "https://letterboxd.com/notabdulaziz/film/hoppers/"
   }
  },
  "f1": {
@@ -49,7 +49,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-08T14:24:06.897Z",
+ "updated": "2026-12-09T16:41:20.565Z",
  "f1Result": {
   "raceName": "Qatar Grand Prix",
   "round": 22,
@@ -88,7 +88,7 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 109,
+   "activeUsers": 107,
    "period": "P28D"
   },
   "docmara": {
@@ -159,12 +159,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1255,
+  "githubPrs": 1257,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2138,
-  "activeDays": 101,
+  "pushes": 2144,
+  "activeDays": 103,
   "first": "2026-08-23"
  },
  "x": {

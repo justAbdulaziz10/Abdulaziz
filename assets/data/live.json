@@ -1,15 +1,15 @@
 {
  "github": {
-  "total": 7401,
-  "activeDays": 316,
-  "streak": 14,
+  "total": 7418,
+  "activeDays": 317,
+  "streak": 15,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-07",
-  "to": "2026-12-09"
+  "to": "2026-12-10"
  },
  "letterboxd": {
   "films": 1657,
@@ -23,13 +23,8 @@
   }
  },
  "f1": {
-  "season": "2026",
-  "round": 23,
-  "raceName": "Abu Dhabi Grand Prix",
-  "circuit": "Yas Marina Circuit",
-  "locality": "Abu Dhabi",
-  "country": "UAE",
-  "start": "2026-12-06T13:00:00Z"
+  "season": "2027",
+  "race": null
  },
  "apps": {
   "echo": {
@@ -49,38 +44,38 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-09T16:41:20.565Z",
+ "updated": "2026-12-10T18:07:50.304Z",
  "f1Result": {
-  "raceName": "Qatar Grand Prix",
-  "round": 22,
-  "date": "2026-11-29",
-  "circuit": "Lusail International Circuit",
+  "raceName": "Abu Dhabi Grand Prix",
+  "round": 23,
+  "date": "2026-12-06",
+  "circuit": "Yas Marina Circuit",
   "podium": [
    {
     "pos": 1,
-    "driver": "Andrea Kimi Antonelli",
-    "code": "ANT",
-    "team": "Mercedes",
-    "time": "1:23:58.209"
+    "driver": "Max Verstappen",
+    "code": "VER",
+    "team": "Red Bull",
+    "time": "1:27:36.635"
    },
    {
     "pos": 2,
-    "driver": "George Russell",
-    "code": "RUS",
-    "team": "Mercedes",
-    "time": "+31.476"
-   },
-   {
-    "pos": 3,
     "driver": "Oscar Piastri",
     "code": "PIA",
     "team": "McLaren",
-    "time": "+33.017"
+    "time": "+1.672"
+   },
+   {
+    "pos": 3,
+    "driver": "Andrea Kimi Antonelli",
+    "code": "ANT",
+    "team": "Mercedes",
+    "time": "+2.315"
    }
   ],
   "fastestLap": {
-   "driver": "Andrea Kimi Antonelli",
-   "time": "1:25.407"
+   "driver": "Max Verstappen",
+   "time": "1:27.335"
   }
  },
  "week": {
@@ -88,7 +83,7 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 107,
+   "activeUsers": 108,
    "period": "P28D"
   },
   "docmara": {
@@ -159,12 +154,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1257,
+  "githubPrs": 1260,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2144,
-  "activeDays": 103,
+  "pushes": 2154,
+  "activeDays": 104,
   "first": "2026-08-23"
  },
  "x": {

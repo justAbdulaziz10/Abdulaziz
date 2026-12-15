@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7451,
-  "activeDays": 320,
-  "streak": 19,
+  "total": 7459,
+  "activeDays": 321,
+  "streak": 20,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-14",
-  "to": "2026-12-14"
+  "to": "2026-12-15"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "Hoppers",
+   "title": "Remarkably Bright Creatures",
    "year": "2026",
-   "watched": "2026-12-09",
-   "rating": 3,
-   "url": "https://letterboxd.com/notabdulaziz/film/hoppers/"
+   "watched": "2026-12-15",
+   "rating": null,
+   "url": "https://letterboxd.com/notabdulaziz/film/remarkably-bright-creatures/"
   }
  },
  "f1": {
@@ -44,7 +44,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-14T19:11:01.396Z",
+ "updated": "2026-12-15T23:02:30.995Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -83,11 +83,11 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 100,
+   "activeUsers": 98,
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 14,
+   "activeUsers": 11,
    "period": "P28D"
   }
  },
@@ -154,12 +154,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1261,
+  "githubPrs": 1264,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2170,
-  "activeDays": 108,
+  "pushes": 2174,
+  "activeDays": 109,
   "first": "2026-08-23"
  },
  "x": {

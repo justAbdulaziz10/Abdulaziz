@@ -1,15 +1,15 @@
 {
  "github": {
-  "total": 7459,
-  "activeDays": 321,
-  "streak": 20,
+  "total": 7474,
+  "activeDays": 322,
+  "streak": 21,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-14",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
  "letterboxd": {
   "films": 1657,
@@ -44,7 +44,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-15T23:02:30.995Z",
+ "updated": "2026-12-16T14:21:16.918Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -83,11 +83,11 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 98,
+   "activeUsers": 97,
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 11,
+   "activeUsers": 10,
    "period": "P28D"
   }
  },
@@ -154,12 +154,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1264,
+  "githubPrs": 1268,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2174,
-  "activeDays": 109,
+  "pushes": 2192,
+  "activeDays": 110,
   "first": "2026-08-23"
  },
  "x": {

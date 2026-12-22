@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7497,
-  "activeDays": 326,
-  "streak": 25,
+  "total": 7508,
+  "activeDays": 328,
+  "streak": 27,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-21",
-  "to": "2026-12-21"
+  "to": "2026-12-22"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "Dune: Part Three",
-   "year": "2026",
-   "watched": "2026-12-18",
-   "rating": 5,
-   "url": "https://letterboxd.com/notabdulaziz/film/dune-part-three/"
+   "title": "Star Wars",
+   "year": "1977",
+   "watched": "2026-12-21",
+   "rating": null,
+   "url": "https://letterboxd.com/notabdulaziz/film/star-wars/1/"
   }
  },
  "f1": {
@@ -44,7 +44,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-21T10:31:42.395Z",
+ "updated": "2026-12-22T10:11:22.975Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -87,7 +87,7 @@
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 10,
+   "activeUsers": 9,
    "period": "P28D"
   }
  },
@@ -154,12 +154,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1273,
+  "githubPrs": 1274,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2207,
-  "activeDays": 114,
+  "pushes": 2212,
+  "activeDays": 115,
   "first": "2026-08-23"
  },
  "x": {

@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7508,
-  "activeDays": 328,
-  "streak": 27,
+  "total": 7514,
+  "activeDays": 329,
+  "streak": 28,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-21",
-  "to": "2026-12-22"
+  "to": "2026-12-23"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "Star Wars",
-   "year": "1977",
-   "watched": "2026-12-21",
-   "rating": null,
-   "url": "https://letterboxd.com/notabdulaziz/film/star-wars/1/"
+   "title": "The Empire Strikes Back",
+   "year": "1980",
+   "watched": "2026-12-23",
+   "rating": 5,
+   "url": "https://letterboxd.com/notabdulaziz/film/the-empire-strikes-back/1/"
   }
  },
  "f1": {
@@ -44,7 +44,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-22T10:11:22.975Z",
+ "updated": "2026-12-23T09:57:19.215Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -87,7 +87,7 @@
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 9,
+   "activeUsers": 15,
    "period": "P28D"
   }
  },
@@ -154,12 +154,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1274,
+  "githubPrs": 1275,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 2212,
-  "activeDays": 115,
+  "pushes": 2264,
+  "activeDays": 116,
   "first": "2026-08-23"
  },
  "x": {
@@ -169,37 +169,23 @@
   "source": "widget",
   "posts": [
    {
-    "id": "2107230218381590626",
-    "date": "2026-10-05T22:03:29.000Z",
-    "text": "التحديث 1.41 وصل للابستور بس وش ابرز اللي سويته اخر فترة معه ؟\n\nصلحت كل المشاكل اللي جتني ملاحظات بخصوصها ، وبعد اكثر ميزة كانت تنطلب ان التطبيق يدعم المقاطع مب بس الصور فتمت ذي حاليًا بعد التحديث اذا دخلت التطبيق بيخيرك اذا تبي تطلعلك المقاطع بعد او تستمر بس عالصور ..",
+    "id": "2132393633576047065",
+    "date": "2026-12-14T08:33:54.000Z",
+    "text": "ياصباح الخير ، مرا دخل التوب 100 بتطبيقات اللايف ستايل 🙌🏻",
     "links": [],
     "lang": "ar",
-    "replies": 1,
+    "replies": 0,
     "reposts": 0,
     "likes": 3,
     "media": [
      {
-      "src": "assets/img/x/2107230218381590626-1.jpg",
-      "w": 942,
-      "h": 2048,
-      "type": "photo",
-      "alt": ""
-     },
-     {
-      "src": "assets/img/x/2107230218381590626-2.jpg",
+      "src": "assets/img/x/2132393633576047065-1.jpg",
       "w": 943,
       "h": 2048,
       "type": "photo",
       "alt": ""
      }
-    ],
-    "quote": {
-     "id": "2071860719620903237",
-     "name": "عبدالعزيز",
-     "handle": "AlkhlaiweA",
-     "lang": "ar",
-     "text": "عدلت صور الـApp Store والوصف حق التطبيق هناك\n\nالحين راضي خلاص ✋🏻"
-    }
+    ]
    },
    {
     "id": "1928194564373856291",

@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7521,
-  "activeDays": 331,
-  "streak": 30,
+  "total": 7524,
+  "activeDays": 332,
+  "streak": 31,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-21",
-  "to": "2026-12-25"
+  "to": "2026-12-26"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "The Empire Strikes Back",
-   "year": "1980",
-   "watched": "2026-12-23",
+   "title": "Artificial",
+   "year": "2026",
+   "watched": "2026-12-25",
    "rating": 5,
-   "url": "https://letterboxd.com/notabdulaziz/film/the-empire-strikes-back/1/"
+   "url": "https://letterboxd.com/notabdulaziz/film/artificial-2026/"
   }
  },
  "f1": {
@@ -44,7 +44,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-25T10:29:21.563Z",
+ "updated": "2026-12-26T09:56:38.063Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -91,11 +91,11 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 87,
+   "activeUsers": 85,
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 19,
+   "activeUsers": 20,
    "period": "P28D"
   }
  },
@@ -162,12 +162,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1276,
+  "githubPrs": 1278,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 3096,
-  "activeDays": 118,
+  "pushes": 3344,
+  "activeDays": 119,
   "first": "2026-08-23"
  },
  "x": {

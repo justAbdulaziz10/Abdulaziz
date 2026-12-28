@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7530,
-  "activeDays": 332,
-  "streak": 32,
+  "total": 7523,
+  "activeDays": 333,
+  "streak": 33,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-28",
-  "to": "2026-12-27"
+  "to": "2026-12-28"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "Artificial",
+   "title": "The Further Mis-Adventures of Cliff Booth",
    "year": "2026",
-   "watched": "2026-12-25",
-   "rating": 5,
-   "url": "https://letterboxd.com/notabdulaziz/film/artificial-2026/"
+   "watched": "2026-12-27",
+   "rating": null,
+   "url": "https://letterboxd.com/notabdulaziz/film/the-further-mis-adventures-of-cliff-booth/"
   }
  },
  "f1": {
@@ -44,7 +44,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-28T03:13:33.170Z",
+ "updated": "2026-12-28T11:27:43.015Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -162,12 +162,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1278,
+  "githubPrs": 1280,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 4004,
-  "activeDays": 120,
+  "pushes": 4265,
+  "activeDays": 121,
   "first": "2026-08-23"
  },
  "x": {

@@ -9,17 +9,17 @@
    "count": 194
   },
   "from": "2025-12-28",
-  "to": "2026-12-28"
+  "to": "2026-12-29"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "The Further Mis-Adventures of Cliff Booth",
+   "title": "Jumanji: Open World",
    "year": "2026",
-   "watched": "2026-12-27",
-   "rating": null,
-   "url": "https://letterboxd.com/notabdulaziz/film/the-further-mis-adventures-of-cliff-booth/"
+   "watched": "2026-12-28",
+   "rating": 3,
+   "url": "https://letterboxd.com/notabdulaziz/film/jumanji-open-world/"
   }
  },
  "f1": {
@@ -44,7 +44,7 @@
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-29T04:53:11.512Z",
+ "updated": "2026-12-29T10:57:04.325Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -91,11 +91,11 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 83,
+   "activeUsers": 84,
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 21,
+   "activeUsers": 23,
    "period": "P28D"
   }
  },

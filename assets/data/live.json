@@ -1,15 +1,15 @@
 {
  "github": {
-  "total": 7523,
-  "activeDays": 333,
-  "streak": 33,
+  "total": 7548,
+  "activeDays": 335,
+  "streak": 35,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-28",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
  "letterboxd": {
   "films": 1657,
@@ -38,13 +38,13 @@
   "docmara": {
    "rating": 4.2,
    "ratings": 5,
-   "version": "1.4.0",
+   "version": "1.4.1",
    "languages": 39,
-   "currentVersionReleaseDate": "2026-12-24T20:55:05Z",
+   "currentVersionReleaseDate": "2026-12-28T23:40:19Z",
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-30T02:09:32.679Z",
+ "updated": "2026-12-30T10:43:43.305Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -83,19 +83,19 @@
    {
     "kind": "app",
     "app": "docmara",
-    "label": "DocMara 1.4.0 on the App Store",
-    "date": "2026-12-24T20:55:05Z",
+    "label": "DocMara 1.4.1 on the App Store",
+    "date": "2026-12-28T23:40:19Z",
     "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
    }
   ]
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 84,
+   "activeUsers": 85,
    "period": "P28D"
   },
   "docmara": {
-   "activeUsers": 23,
+   "activeUsers": 25,
    "period": "P28D"
   }
  },
@@ -162,12 +162,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1280,
+  "githubPrs": 1286,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 4265,
-  "activeDays": 121,
+  "pushes": 4381,
+  "activeDays": 123,
   "first": "2026-08-23"
  },
  "x": {

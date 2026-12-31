@@ -1,25 +1,25 @@
 {
  "github": {
-  "total": 7548,
-  "activeDays": 335,
-  "streak": 35,
+  "total": 7570,
+  "activeDays": 336,
+  "streak": 36,
   "longestStreak": 106,
   "busiest": {
    "date": "2026-09-10",
    "count": 194
   },
   "from": "2025-12-28",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
  "letterboxd": {
   "films": 1657,
   "thisYear": 75,
   "latest": {
-   "title": "Jumanji: Open World",
-   "year": "2026",
-   "watched": "2026-12-28",
-   "rating": 3,
-   "url": "https://letterboxd.com/notabdulaziz/film/jumanji-open-world/"
+   "title": "Star Wars: Episode III – Revenge of the Sith",
+   "year": "2005",
+   "watched": "2026-12-30",
+   "rating": 5,
+   "url": "https://letterboxd.com/notabdulaziz/film/star-wars-episode-iii-revenge-of-the-sith/4/"
   }
  },
  "f1": {
@@ -36,15 +36,15 @@
    "url": "https://apps.apple.com/sa/app/echo-photo-journal-memories/id6775021634?uo=4"
   },
   "docmara": {
-   "rating": 4.2,
-   "ratings": 5,
+   "rating": 4.3,
+   "ratings": 6,
    "version": "1.4.1",
    "languages": 39,
    "currentVersionReleaseDate": "2026-12-28T23:40:19Z",
    "url": "https://apps.apple.com/sa/app/docmara-scan-compress-pdf/id6780952627?uo=4"
   }
  },
- "updated": "2026-12-30T10:43:43.305Z",
+ "updated": "2026-12-31T10:52:13.243Z",
  "f1Result": {
   "raceName": "Abu Dhabi Grand Prix",
   "round": 23,
@@ -91,7 +91,7 @@
  },
  "revenuecat": {
   "echo": {
-   "activeUsers": 85,
+   "activeUsers": 82,
    "period": "P28D"
   },
   "docmara": {
@@ -162,12 +162,12 @@
   ]
  },
  "work": {
-  "githubPrs": 1286,
+  "githubPrs": 1294,
   "gitlabMrs": 49
  },
  "gitlab": {
-  "pushes": 4381,
-  "activeDays": 123,
+  "pushes": 4496,
+  "activeDays": 124,
   "first": "2026-08-23"
  },
  "x": {
